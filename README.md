@@ -20,3 +20,4 @@ Important things to note:
 ## Upcoming
 
 - Instructions on how to properly use the script (WIP)
+Test line from MacOS terminal
